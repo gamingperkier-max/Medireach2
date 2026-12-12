@@ -47,7 +47,8 @@ Change any of these in `index.html` (search for the text).
 - **Schools / Partners / Referrals**: three cards in the "Learn more" section open detail panels
   (one at a time). `#schools`, `#partners` and `#referrals` links open the right panel.
 - **FAQ**: accordion.
-- **See MediReach in Action** (Services section): the prototype demo video, 16:9, with controls and no autoplay.
+- **Watch Our Product Pitch** (Services section): the prototype demo video, 16:9, with controls and no autoplay.
+- **Our prototype product / Try the Prototype**: a labeled bar above the demo video. The button opens https://healthcore.ai.studio/ in a new tab.
 - **Watch Our Company Pitch**: opens the pitch video in a pop-up on the same page. Close it with the X, by
   clicking outside it, or with Escape. Closing stops and rewinds the video. The page behind does not scroll.
 - **Light / dark mode**: the switch in the header. The choice is saved in the browser (`localStorage`,
